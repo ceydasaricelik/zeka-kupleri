@@ -1,0 +1,7 @@
+{
+  "name": "Zeka Küpleri",
+  "description": "5-6 yaş grubu çocuklar için Türkçe sesli rehberlik içeren eğitici oyun ve sanat atölyesi.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
